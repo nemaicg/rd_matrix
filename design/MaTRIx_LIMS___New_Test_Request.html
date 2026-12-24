@@ -1,0 +1,741 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaTRIx LIMS — New Sample Test Request</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1dec3ada2ca8e4b4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#760009',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#991B1B',
+        'light-on-primary-container': '#FFAAA1',
+        'light-secondary': '#4059AA',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8FA7FE',
+        'light-on-secondary-container': '#1D3989',
+        'light-tertiary': '#003A5C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00527F',
+        'light-on-tertiary-container': '#8CC5F8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#261817',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#EED4D1',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EF',
+        'light-surface-container': '#FFE9E6',
+        'light-surface-container-high': '#FCE2DF',
+        'light-surface-container-highest': '#F6DDDA',
+        'light-on-surface': '#261817',
+        'light-surface-variant': '#FEDAD6',
+        'light-on-surface-variant': '#59413E',
+        'light-outline': '#8D706D',
+        'light-outline-variant': '#E1BFBB',
+        'light-inverse-surface': '#3C2D2B',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4AC',
+        'dark-primary': '#FFB4AC',
+        'dark-on-primary': '#690007',
+        'dark-primary-container': '#991B1B',
+        'dark-on-primary-container': '#FFAAA1',
+        'dark-secondary': '#B6C4FF',
+        'dark-on-secondary': '#05297A',
+        'dark-secondary-container': '#264191',
+        'dark-on-secondary-container': '#9DB2FF',
+        'dark-tertiary': '#94CCFF',
+        'dark-on-tertiary': '#003352',
+        'dark-tertiary-container': '#00527F',
+        'dark-on-tertiary-container': '#8CC5F8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100F',
+        'dark-on-background': '#F6DDDA',
+        'dark-surface': '#1D100F',
+        'dark-surface-dim': '#1D100F',
+        'dark-surface-bright': '#453534',
+        'dark-surface-container-lowest': '#170B0A',
+        'dark-surface-container-low': '#261817',
+        'dark-surface-container': '#2A1C1B',
+        'dark-surface-container-high': '#352625',
+        'dark-surface-container-highest': '#41312F',
+        'dark-on-surface': '#F6DDDA',
+        'dark-surface-variant': '#59413E',
+        'dark-on-surface-variant': '#E1BFBB',
+        'dark-outline': '#A88A86',
+        'dark-outline-variant': '#59413E',
+        'dark-inverse-surface': '#F6DDDA',
+        'dark-inverse-on-surface': '#3C2D2B',
+        'dark-inverse-primary': '#B02D29',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'hover-lift': '180ms',
+        'panel-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'hover-lift': '0ms',
+        'panel-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'hover-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared LIMS App Shell Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-lg min-w-0">
+          <a href="../matrix-home/MatrixHome.html" class="shrink-0 flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+            <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hexagon</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">MaTRIx LIMS</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">PRODUCTION MIS LINKED</span>
+            </div>
+          </a>
+
+          <nav aria-label="LIMS navigation" class="hidden md:flex items-center gap-gutter-md">
+            <a href="../lims-dashboard/LabDashboard.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Dashboard</a>
+            <a href="../lims-heat-registry/HeatRegistry.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Heat Registry</a>
+            <a href="../lims-heat-detail/HeatDetail.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Heat Record</a>
+            <a href="TestRequest.html" aria-current="page" class="font-label text-label-md text-light-primary border-b-2 border-light-primary py-gutter-xs" data-design-text-token="label-md">Test Request</a>
+            <a href="../lims-pilot-melt/PilotMeltRequest.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Pilot Melt</a>
+            <a href="../lims-analytics/AnalyticsDecision.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Analytics</a>
+          </nav>
+        </div>
+
+        <div class="shrink-0 flex items-center gap-gutter-md">
+          <!-- COMPONENT: badge-mis-status -->
+          <span data-component-id="badge-mis-status" data-component-type="badge" data-component-variant="status" role="status" class="hidden lg:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant">
+            <span class="inline-block w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">MIS SYNC: LIVE</span>
+          </span>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="TestRequest.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary px-gutter-lg py-gutter-sm rounded transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">New Test Request</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+
+      <div class="flex flex-col gap-gutter-xs">
+        <a href="../lims-heat-registry/HeatRegistry.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant hover:text-light-primary w-fit">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md">Back to Heat Registry</span>
+        </a>
+        <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">New Sample Test Request</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">Select a Heat Identity from Production MIS or R&amp;D Pilot Melting and specify the characterization or product performance test. MaTRIx automatically checks prior records on the same Heat ID.</p>
+      </div>
+
+      <!-- Request Form Card -->
+      <form id="test-request-form" onsubmit="handleSubmitRequest(event)" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Step 1: Production MIS Source, Heat ID & Sample -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="mis-source-select" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">1. Production MIS Source</label>
+            <select id="mis-source-select" onchange="updateHeatsByMis()" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-gutter-md py-gutter-sm font-body text-body-md focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <option value="TSJ">TSJ · Tata Steel Jamshedpur</option>
+              <option value="TSK">TSK · Tata Steel Kalinganagar</option>
+              <option value="TSM">TSM · Tata Steel Meramandly</option>
+              <option value="RND">R-Series · R&amp;D Pilot Melt</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="mis-heat-select" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">2. Heat Identity (MIS / R-Series)</label>
+            <select id="mis-heat-select" onchange="checkDuplicateTest()" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-gutter-md py-gutter-sm font-mono text-mono-md focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <option value="HT-2026-8841">HT-2026-8841 · API 5L X70 (LD2)</option>
+              <option value="HT-2026-8795">HT-2026-8795 · DR-8 Tinplate (CRM)</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="sample-select" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">3. Linked Sample ID</label>
+            <select id="sample-select" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-gutter-md py-gutter-sm font-mono text-mono-md focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <option value="SMP-8841-A1">SMP-8841-A1 · Head-End Coupon</option>
+              <option value="SMP-8841-B2">SMP-8841-B2 · Mid-Width Strip</option>
+              <option value="NEW">+ Register New Sample</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Step 1B: Processing Stage & CCHP Scientific Services Link -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="process-stage-select" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">4. Processing Stage</label>
+            <select id="process-stage-select" onchange="handleStageChange()" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-gutter-md py-gutter-sm font-body text-body-md focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <option value="hot-rolled">After Hot Rolling</option>
+              <option value="as-cast">After Casting (As-Cast / Slab)</option>
+              <option value="forged">After Forging</option>
+              <option value="cold-rolled">After Cold Rolling</option>
+              <option value="plant-annealed">After Plant Annealing</option>
+              <option value="rnd-gleeble">R&amp;D Gleeble / Annealing Simulator</option>
+              <option value="cchp-customer">Customer Downstream (Forming / Bending / Painting · CCHP)</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="test-category" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">5. R&amp;D Group &amp; Equipment Owner</label>
+            <select id="test-category" onchange="updateTestMethods()" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-gutter-md py-gutter-sm font-body text-body-md focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <option value="prod-char">Product Characterization Group (SEM, TEM, XRD, EBSD)</option>
+              <option value="prod-dev">Product Development Group (Heat Making, Rolling, Gleeble, Dilatometer)</option>
+              <option value="surface-coating">Surface &amp; Coating Group (Coating, AES/GD-OES, Corrosion)</option>
+              <option value="prod-app">Product Application Group (Tensile, Hardness, Fatigue, Forming)</option>
+              <option value="welding-joining">Welding &amp; Joining Group (Welding, 3D Printing)</option>
+              <option value="ndt">NDT Group (Ultrasonic, Eddy Current, Radiography)</option>
+              <option value="external-lab">External Lab / Institution (IITs, CSIR Laboratories)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- CCHP Scientific Services Traceability (shown for Customer Downstream Defect/Failure Samples) -->
+        <div id="cchp-panel" hidden class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">CCHP Scientific Services · Customer Defect / Failure Sample</span>
+            <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-secondary" data-design-text-token="mono-sm">CCHP AUTO-LINKED TO HEAT ID</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="cchp-case-id" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">CCHP Case / Ticket ID</label>
+              <input id="cchp-case-id" type="text" value="CCHP-2026-4418" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-sm font-mono text-mono-sm focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="cchp-coil-no" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Customer HR / CR Coil No.</label>
+              <input id="cchp-coil-no" type="text" value="MIS-CL-9042" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-sm font-mono text-mono-sm focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Handling Group</span>
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Scientific Services · Failure Analysis</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- External Laboratory / Academic Institution Panel (IITs, CSIR Labs) -->
+        <div id="external-lab-panel" hidden class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">External Laboratory / Institution Collaboration</span>
+            <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-secondary" data-design-text-token="mono-sm">LINKED TO HEAT ID &amp; GPMS 2.0</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="ext-institution" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Partner Institution (IIT / CSIR)</label>
+              <select id="ext-institution" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-sm font-body text-body-sm focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <option value="IIT Madras">IIT Madras (National APT / Micro-Analysis)</option>
+                <option value="IIT Kharagpur">IIT Kharagpur (Metallurgical &amp; Materials Engg.)</option>
+                <option value="IIT Bombay">IIT Bombay (Advanced Characterization)</option>
+                <option value="CSIR-NML Jamshedpur">CSIR-NML Jamshedpur (Creep &amp; Fracture Lab)</option>
+                <option value="RRCAT / CSIR">RRCAT / Other CSIR Accredited Lab</option>
+              </select>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="ext-ref-id" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">External Work Order / MoU Ref.</label>
+              <input id="ext-ref-id" type="text" value="EXT-IITM-2026-08" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-sm font-mono text-mono-sm focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Result Linkage</span>
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Heat ID + GPMS 2.0 Project</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: Specific Equipment & Test Method -->
+        <div class="grid grid-cols-1 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="test-method" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">6. Specific Equipment &amp; Test Method</label>
+            <select id="test-method" onchange="checkDuplicateTest()" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-gutter-md py-gutter-sm font-body text-body-md focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <option value="ebsd">FE-SEM / EBSD Microstructure (Zeiss Supra 55)</option>
+              <option value="tem">TEM Nanoprecipitate Study (FEI Titan)</option>
+              <option value="xrd">XRD Retained Austenite &amp; Texture (Bruker D8)</option>
+              <option value="optical">Optical Metallography &amp; Inclusion Rating</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Step 3: Optional GPMS 2.0 Research Project Link -->
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <label for="gpms-project-select" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">7. Approved Research Project (GPMS 2.0 · Optional)</label>
+            <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-secondary" data-design-text-token="mono-sm">GPMS 2.0 · LOGGED PROJECTS</span>
+          </div>
+          <select id="gpms-project-select" onchange="updateGpmsMeta()" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-sm font-body text-body-md focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <option value="NONE">None — Standalone Sample Characterization</option>
+            <option value="GPMS-2026-104" selected>GPMS-2026-104 · H₂-Resistant Sour Service Linepipe (Approved)</option>
+            <option value="GPMS-2026-089">GPMS-2026-089 · Next-Gen UHSS DP980/1180 Formability (Approved)</option>
+            <option value="GPMS-2026-112">GPMS-2026-112 · EAF Scrap Residual Cu/Sn Control (Approved)</option>
+            <option value="GPMS-2026-127">GPMS-2026-127 · Fe-Mn-Al-C Lightweight Automotive Alloy (Approved)</option>
+          </select>
+          <div id="gpms-meta-bar" class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-xs">
+            <span id="gpms-meta-text" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">PI: Dr. A. Pathak · Flat Products R&amp;D · Approved in GPMS 2.0 on 2026-09-14</span>
+            <span id="gpms-status-pill" class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">STATUS: APPROVED · ACTIVE</span>
+          </div>
+        </div>
+
+        <!-- Live Duplicate-Test Prompt Banner -->
+        <div id="duplicate-alert" role="alert" class="bg-light-error-container border border-light-primary rounded p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-on-error-container shrink-0" aria-hidden="true">history</span>
+            <div class="flex flex-col gap-gutter-xs flex-1">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-title-lg text-light-on-error-container" data-design-text-token="title-lg">Existing Test Result Found on This Heat ID</h2>
+                <span id="dup-meta-badge" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest text-light-primary tabular-nums" data-design-text-token="mono-sm">2026-11-18 · SMP-8841-A1</span>
+              </div>
+              <p id="dup-summary" class="font-body text-body-md text-light-on-error-container" data-design-text-token="body-md">FE-SEM / EBSD Microstructure was already completed for Heat ID HT-2026-8841 by Dr. A. Pathak (Result: Acicular ferrite 78%, Avg grain 4.2 µm).</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <button type="button" onclick="reuseExistingForGpms()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-primary text-light-primary hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>
+                <span data-design-text-token="label-md">Reuse &amp; Share Result with GPMS 2.0 Project</span>
+              </button>
+              <a href="../lims-heat-detail/HeatDetail.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-error-container underline hover:no-underline">
+                <span data-design-text-token="label-lg">View Heat Record</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+            </div>
+
+            <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+              <input id="override-duplicate" type="checkbox" onchange="toggleOverride(this.checked)" class="rounded border-light-primary text-light-primary focus:ring-light-primary">
+              <span class="font-label text-label-md text-light-on-error-container" data-design-text-token="label-md">Proceed with repeat test anyway</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Clean Ready Banner (shown when no prior test exists) -->
+        <div id="clear-alert" hidden class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-lg flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-headline-md text-light-secondary shrink-0" aria-hidden="true">verified</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">No Prior Test Recorded for This Heat ID</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Results will automatically link to the unified Heat Identity record upon completion.</span>
+          </div>
+        </div>
+
+        <!-- Justification (required if repeating a test) -->
+        <div id="justification-group" hidden class="flex flex-col gap-gutter-xs">
+          <label for="repeat-reason" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Repeat Test Justification (Required)</label>
+          <textarea id="repeat-reason" rows="2" placeholder="e.g., Verifying tail-end coil location or post-annealing microstructure shift" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-gutter-md py-gutter-sm font-body text-body-md focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"></textarea>
+        </div>
+
+        <!-- Submit Row -->
+        <div class="flex items-center justify-end gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+          <a href="../lims-heat-registry/HeatRegistry.html" class="px-gutter-lg py-gutter-sm rounded border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">
+            <span data-design-text-token="label-lg">Cancel</span>
+          </a>
+          <button id="submit-request-btn" type="submit" disabled class="px-gutter-xl py-gutter-sm rounded bg-light-surface-container-highest text-light-on-surface-variant opacity-60 font-label text-label-lg cursor-not-allowed transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Log Sample Test Request</span>
+          </button>
+        </div>
+
+      </form>
+
+      <!-- Confirmation Banner -->
+      <div id="request-confirmed" hidden class="bg-light-surface-container-lowest border border-light-secondary rounded p-gutter-xl flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-headline-lg text-light-secondary" aria-hidden="true">check_circle</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Test Request Linked to Heat Identity</h2>
+            <p id="confirm-summary" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">The lab work order has been queued and attached to the unified Heat ID record.</p>
+          </div>
+        </div>
+        <a href="../lims-heat-detail/HeatDetail.html" class="px-gutter-lg py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-lg">
+          <span data-design-text-token="label-lg">View Heat Record</span>
+        </a>
+      </div>
+
+    </main>
+
+    <!-- Shared LIMS Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tata Steel R&amp;D MaTRIx · Integrated Laboratory Management System</span>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">PRODUCTION MIS · ISO/IEC 17025</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    var heatsByMis = {
+      TSJ: [
+        { value: 'HT-2026-8841', label: 'HT-2026-8841 · API 5L X70 (LD2)' },
+        { value: 'HT-2026-8795', label: 'HT-2026-8795 · DR-8 Tinplate (CRM)' }
+      ],
+      TSK: [
+        { value: 'HT-2026-8839', label: 'HT-2026-8839 · DP980 UHSS (SMS-1)' },
+        { value: 'HT-2026-8824', label: 'HT-2026-8824 · IF Automotive (CAPL)' }
+      ],
+      TSM: [
+        { value: 'HT-2026-8812', label: 'HT-2026-8812 · EAF Scrap E350 (EAF-2)' },
+        { value: 'HT-2026-8803', label: 'HT-2026-8803 · Fe-550D Rebar (SMS-B)' }
+      ],
+      RND: [
+        { value: 'R-20261221-01', label: 'R-20261221-01 · Fe-Mn-Al-C Lightweight (VIF)' },
+        { value: 'R-20261219-03', label: 'R-20261219-03 · CRNO Electrical Steel (VIM)' }
+      ]
+    };
+
+    var priorTests = {
+      'HT-2026-8841': {
+        'ebsd': { stage: 'hot-rolled', stageLabel: 'After Hot Rolling', date: '2026-11-18', sample: 'SMP-8841-A1', by: 'Dr. A. Pathak', result: 'Acicular ferrite 78%, Avg grain 4.2 µm' },
+        'xrd': { stage: 'cold-rolled', stageLabel: 'After Cold Rolling', date: '2026-11-24', sample: 'SMP-8841-B2', by: 'K. Nair', result: 'RA < 1.2%, Uniform {112}<110>' },
+        'h2': { stage: 'plant-annealed', stageLabel: 'After Plant Annealing', date: '2026-11-28', sample: 'SMP-8841-A1', by: 'Dr. A. Pathak', result: 'D_eff = 1.4 × 10⁻¹⁰ m²/s (Pass)' },
+        'tensile': { stage: 'hot-rolled', stageLabel: 'After Hot Rolling', date: '2026-11-29', sample: 'SMP-8841-B2', by: 'S. Chatterjee', result: 'YS 512 MPa, UTS 608 MPa, El 24.5%' }
+      },
+      'HT-2026-8839': {
+        'ebsd': { stage: 'hot-rolled', stageLabel: 'After Hot Rolling', date: '2026-12-02', sample: 'SMP-8839-A1', by: 'H. Vegter', result: 'Martensite-ferrite dual phase 34/66%' }
+      },
+      'HT-2026-8812': {
+        'aes': { stage: 'hot-rolled', stageLabel: 'After Hot Rolling', date: '2026-11-15', sample: 'SMP-8812-A1', by: 'S. Mukherjee', result: 'Cu-enriched oxide interface 180 nm' }
+      },
+      'R-20261219-03': {
+        'xrd': { stage: 'rnd-gleeble', stageLabel: 'R&D Gleeble / Annealing Simulator', date: '2026-12-20', sample: 'SMP-R1903-A1', by: 'K. Nair', result: 'Goss texture {110}<001> intensity 6.4×' }
+      }
+    };
+
+    var methodOptions = {
+      'prod-char': [
+        { value: 'ebsd', label: 'FE-SEM / EBSD Microstructure (Zeiss Supra 55)' },
+        { value: 'tem', label: 'TEM Nanoprecipitate Study (FEI Titan)' },
+        { value: 'xrd', label: 'XRD Retained Austenite & Texture (Bruker D8)' },
+        { value: 'optical', label: 'Optical Metallography & Inclusion Rating' }
+      ],
+      'prod-dev': [
+        { value: 'gleeble', label: 'Gleeble 3800 Thermomechanical Simulation' },
+        { value: 'dilatometer', label: 'Quenching Dilatometry (CCT / TTT)' },
+        { value: 'pilot-roll', label: 'Pilot Hot/Cold Rolling & Heat Treatment' }
+      ],
+      'surface-coating': [
+        { value: 'aes', label: 'AES / GD-OES Surface & Coating Depth Profile' },
+        { value: 'h2', label: 'Hydrogen Permeation & Corrosion (ISO 17081)' },
+        { value: 'salt-spray', label: 'Cyclic Corrosion & Salt Spray (ASTM B117)' }
+      ],
+      'prod-app': [
+        { value: 'tensile', label: 'Uniaxial Tensile (Instron 250 kN · ASTM E8)' },
+        { value: 'fatigue', label: 'High-Cycle Fatigue & Fracture Mechanics' },
+        { value: 'forming', label: 'Forming Limit / Cupping & FEM Simulation' },
+        { value: 'hardness', label: 'Micro-Vickers / Rockwell Hardness Traverse' }
+      ],
+      'welding-joining': [
+        { value: 'laser-weld', label: 'Fiber Laser / Spot Welding & Weldability' },
+        { value: 'am-3d', label: 'Wire-Arc / Laser 3D Printing (Additive Mfg)' }
+      ],
+      'ndt': [
+        { value: 'paut', label: 'Phased-Array Ultrasonic Testing (PAUT)' },
+        { value: 'eddy-xray', label: 'Eddy Current & Digital X-Ray Radiography' }
+      ],
+      'external-lab': [
+        { value: 'apt', label: '3D Atom Probe Tomography (APT) — IIT Madras / IIT Bombay' },
+        { value: 'synchrotron', label: 'Synchrotron High-Energy XRD — RRCAT / CSIR-NML' },
+        { value: 'creep-rupture', label: 'Long-Term Creep & Rupture — CSIR-NML Jamshedpur' },
+        { value: 'esca-icp', label: 'HR-ICP-MS / XPS Trace Analysis — IIT Kharagpur / CSIR' }
+      ]
+    };
+
+    function handleStageChange() {
+      var stage = document.getElementById('process-stage-select').value;
+      var cchpPanel = document.getElementById('cchp-panel');
+      if (stage === 'cchp-customer') {
+        cchpPanel.removeAttribute('hidden');
+      } else {
+        cchpPanel.setAttribute('hidden', '');
+      }
+      checkDuplicateTest();
+    }
+
+    function updateHeatsByMis() {
+      var mis = document.getElementById('mis-source-select').value;
+      var heatSelect = document.getElementById('mis-heat-select');
+      heatSelect.innerHTML = '';
+      (heatsByMis[mis] || []).forEach(function (opt) {
+        var el = document.createElement('option');
+        el.value = opt.value;
+        el.textContent = opt.label;
+        heatSelect.appendChild(el);
+      });
+      checkDuplicateTest();
+    }
+
+    function updateTestMethods() {
+      var cat = document.getElementById('test-category').value;
+      var extPanel = document.getElementById('external-lab-panel');
+      if (cat === 'external-lab') {
+        extPanel.removeAttribute('hidden');
+      } else {
+        extPanel.setAttribute('hidden', '');
+      }
+      var select = document.getElementById('test-method');
+      select.innerHTML = '';
+      methodOptions[cat].forEach(function (opt) {
+        var el = document.createElement('option');
+        el.value = opt.value;
+        el.textContent = opt.label;
+        select.appendChild(el);
+      });
+      checkDuplicateTest();
+    }
+
+    function checkDuplicateTest() {
+      var heat = document.getElementById('mis-heat-select').value;
+      var stage = document.getElementById('process-stage-select').value;
+      var methodSelect = document.getElementById('test-method');
+      var method = methodSelect.value;
+      var methodLabel = methodSelect.options[methodSelect.selectedIndex].text;
+      var dupAlert = document.getElementById('duplicate-alert');
+      var clearAlert = document.getElementById('clear-alert');
+      var justGroup = document.getElementById('justification-group');
+      var overrideCheck = document.getElementById('override-duplicate');
+
+      overrideCheck.checked = false;
+      justGroup.setAttribute('hidden', '');
+
+      var match = priorTests[heat] && priorTests[heat][method];
+      if (match && match.stage === stage) {
+        document.getElementById('dup-meta-badge').textContent = match.date + ' · ' + match.sample + ' · ' + match.stageLabel;
+        document.getElementById('dup-summary').textContent = methodLabel + ' (' + match.stageLabel + ') was already completed for Heat ID ' + heat + ' by ' + match.by + ' (Result: ' + match.result + ').';
+        dupAlert.removeAttribute('hidden');
+        clearAlert.setAttribute('hidden', '');
+        setSubmitEnabled(false);
+      } else {
+        dupAlert.setAttribute('hidden', '');
+        clearAlert.removeAttribute('hidden');
+        setSubmitEnabled(true);
+      }
+      updateSuggestedTests(stage);
+    }
+
+    var stageSuggestions = {
+      'hot-rolled': {
+        context: 'BASED ON SIMILAR HOT-ROLLED HEATS (92% MATCH)',
+        items: [
+          { group: 'surface-coating', method: 'h2-perm', title: 'Devanathan H₂ Permeation Cell', owner: 'Surface & Coating Group · 94% co-occurrence' },
+          { group: 'prod-app', method: 'tensile', title: 'Room/High-Temp Tensile & Charpy Impact', owner: 'Product Application Group · 89% co-occurrence' }
+        ]
+      },
+      'cchp-customer': {
+        context: 'BASED ON SIMILAR CCHP FAILURE AUDITS (96% MATCH)',
+        items: [
+          { group: 'prod-char', method: 'ebsd', title: 'FE-SEM / EBSD Microstructure (Fracture Origin)', owner: 'Product Characterization · 96% co-occurrence' },
+          { group: 'ndt', method: 'paut', title: 'Phased-Array Ultrasonic Testing (PAUT)', owner: 'NDT Group · 84% co-occurrence' }
+        ]
+      },
+      'rnd-gleeble': {
+        context: 'BASED ON R&D GLEEBLE / DILATOMETER RUNS (91% MATCH)',
+        items: [
+          { group: 'prod-char', method: 'xrd', title: 'XRD Retained Austenite & Texture', owner: 'Product Characterization · 91% co-occurrence' },
+          { group: 'external-lab', method: 'apt', title: '3D Atom Probe Tomography (IIT Madras)', owner: 'External Lab Collaboration · 76% co-occurrence' }
+        ]
+      },
+      'default': {
+        context: 'BASED ON SIMILAR PRODUCTION & R&D HEATS (88% MATCH)',
+        items: [
+          { group: 'prod-char', method: 'ebsd', title: 'FE-SEM / EBSD Microstructure', owner: 'Product Characterization · 88% co-occurrence' },
+          { group: 'prod-app', method: 'forming', title: 'FLC & Hole Expansion Forming Test', owner: 'Product Application Group · 81% co-occurrence' }
+        ]
+      }
+    };
+
+    function updateSuggestedTests(stage) {
+      var pack = stageSuggestions[stage] || stageSuggestions['default'];
+      document.getElementById('ai-suggest-context').textContent = pack.context;
+      var list = document.getElementById('ai-suggest-list');
+      list.innerHTML = '';
+      pack.items.forEach(function (item) {
+        var card = document.createElement('div');
+        card.className = 'p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-md';
+        card.innerHTML =
+          '<div class="flex flex-col gap-gutter-xs">' +
+            '<span class="font-label text-label-md text-light-on-surface">' + item.title + '</span>' +
+            '<span class="font-mono text-mono-sm text-light-on-surface-variant">' + item.owner + '</span>' +
+          '</div>' +
+          '<button type="button" onclick="applySuggestedTest(\'' + item.group + '\', \'' + item.method + '\', \'' + item.title + '\')" class="shrink-0 px-gutter-sm py-gutter-xs rounded border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary font-label text-label-sm transition-colors duration-state-change cursor-pointer">Select</button>';
+        list.appendChild(card);
+      });
+    }
+
+    function applySuggestedTest(group, method, title) {
+      document.getElementById('test-category').value = group;
+      updateTestMethods();
+      document.getElementById('test-method').value = method;
+      checkDuplicateTest();
+      document.getElementById('ai-queued-text').textContent = 'Loaded "' + title + '" into this test request.';
+      document.getElementById('ai-queued-toast').removeAttribute('hidden');
+    }
+
+    function toggleOverride(checked) {
+      var justGroup = document.getElementById('justification-group');
+      if (checked) {
+        justGroup.removeAttribute('hidden');
+        setSubmitEnabled(true);
+      } else {
+        justGroup.setAttribute('hidden', '');
+        setSubmitEnabled(false);
+      }
+    }
+
+    function setSubmitEnabled(enabled) {
+      var btn = document.getElementById('submit-request-btn');
+      btn.disabled = !enabled;
+      if (enabled) {
+        btn.classList.remove('bg-light-surface-container-highest', 'text-light-on-surface-variant', 'opacity-60', 'cursor-not-allowed');
+        btn.classList.add('bg-light-primary', 'text-light-on-primary', 'hover:bg-light-primary-container', 'cursor-pointer');
+      } else {
+        btn.classList.add('bg-light-surface-container-highest', 'text-light-on-surface-variant', 'opacity-60', 'cursor-not-allowed');
+        btn.classList.remove('bg-light-primary', 'text-light-on-primary', 'hover:bg-light-primary-container', 'cursor-pointer');
+      }
+    }
+
+    var gpmsProjects = {
+      'GPMS-2026-104': 'PI: Dr. A. Pathak · Flat Products R&D · Approved in GPMS 2.0 on 2026-09-14',
+      'GPMS-2026-089': 'PI: H. Vegter · Automotive UHSS R&D · Approved in GPMS 2.0 on 2026-08-22',
+      'GPMS-2026-112': 'PI: S. Mukherjee · EAF & Scrap Metallurgy · Approved in GPMS 2.0 on 2026-10-05',
+      'GPMS-2026-127': 'PI: K. Nair · Novel Alloy Design · Approved in GPMS 2.0 on 2026-11-03'
+    };
+
+    function updateGpmsMeta() {
+      var val = document.getElementById('gpms-project-select').value;
+      var bar = document.getElementById('gpms-meta-bar');
+      if (val === 'NONE') {
+        bar.setAttribute('hidden', '');
+      } else {
+        document.getElementById('gpms-meta-text').textContent = gpmsProjects[val] || '';
+        bar.removeAttribute('hidden');
+      }
+    }
+
+    function reuseExistingForGpms() {
+      var heat = document.getElementById('mis-heat-select').value;
+      var methodSelect = document.getElementById('test-method');
+      var methodLabel = methodSelect.options[methodSelect.selectedIndex].text;
+      var gpms = document.getElementById('gpms-project-select').value;
+      var target = gpms !== 'NONE' ? 'GPMS 2.0 project ' + gpms : 'your research workspace';
+      document.getElementById('confirm-summary').textContent =
+        'Existing ' + methodLabel + ' data for Heat ID ' + heat + ' has been shared with ' + target + ' — no repeat test or new lab heat required.';
+      document.getElementById('test-request-form').setAttribute('hidden', '');
+      document.getElementById('request-confirmed').removeAttribute('hidden');
+    }
+
+    function handleSubmitRequest(event) {
+      event.preventDefault();
+      var heat = document.getElementById('mis-heat-select').value;
+      var groupSelect = document.getElementById('test-category');
+      var groupLabel = groupSelect.options[groupSelect.selectedIndex].text.split(' (')[0];
+      var methodSelect = document.getElementById('test-method');
+      var methodLabel = methodSelect.options[methodSelect.selectedIndex].text;
+      var stageSelect = document.getElementById('process-stage-select');
+      var stageLabel = stageSelect.options[stageSelect.selectedIndex].text;
+      var gpms = document.getElementById('gpms-project-select').value;
+      var summary = 'Work order routed to ' + groupLabel + ' (' + methodLabel + ' · ' + stageLabel + ') and attached to Heat ID ' + heat;
+      if (groupSelect.value === 'external-lab') {
+        var extInst = document.getElementById('ext-institution').value;
+        var extRef = document.getElementById('ext-ref-id').value.trim() || 'EXT-IITM-2026-08';
+        summary += ' via ' + extInst + ' (' + extRef + ')';
+      }
+      if (stageSelect.value === 'cchp-customer') {
+        var cchpId = document.getElementById('cchp-case-id').value.trim() || 'CCHP-2026-4418';
+        summary += ' + CCHP sample ' + cchpId;
+      }
+      summary += gpms !== 'NONE' ? ' + GPMS 2.0 project ' + gpms + '.' : '.';
+      document.getElementById('confirm-summary').textContent = summary;
+      document.getElementById('test-request-form').setAttribute('hidden', '');
+      document.getElementById('request-confirmed').removeAttribute('hidden');
+    }
+
+    updateSuggestedTests(document.getElementById('process-stage-select').value);
+  </script>
+
+
+
+</body></html>

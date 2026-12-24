@@ -1,0 +1,702 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaTRIx LIMS — Heat ID Record HT-2026-8841</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1dec3ada2ca8e4b4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#760009',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#991B1B',
+        'light-on-primary-container': '#FFAAA1',
+        'light-secondary': '#4059AA',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8FA7FE',
+        'light-on-secondary-container': '#1D3989',
+        'light-tertiary': '#003A5C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00527F',
+        'light-on-tertiary-container': '#8CC5F8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#261817',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#EED4D1',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EF',
+        'light-surface-container': '#FFE9E6',
+        'light-surface-container-high': '#FCE2DF',
+        'light-surface-container-highest': '#F6DDDA',
+        'light-on-surface': '#261817',
+        'light-surface-variant': '#FEDAD6',
+        'light-on-surface-variant': '#59413E',
+        'light-outline': '#8D706D',
+        'light-outline-variant': '#E1BFBB',
+        'light-inverse-surface': '#3C2D2B',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4AC',
+        'dark-primary': '#FFB4AC',
+        'dark-on-primary': '#690007',
+        'dark-primary-container': '#991B1B',
+        'dark-on-primary-container': '#FFAAA1',
+        'dark-secondary': '#B6C4FF',
+        'dark-on-secondary': '#05297A',
+        'dark-secondary-container': '#264191',
+        'dark-on-secondary-container': '#9DB2FF',
+        'dark-tertiary': '#94CCFF',
+        'dark-on-tertiary': '#003352',
+        'dark-tertiary-container': '#00527F',
+        'dark-on-tertiary-container': '#8CC5F8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100F',
+        'dark-on-background': '#F6DDDA',
+        'dark-surface': '#1D100F',
+        'dark-surface-dim': '#1D100F',
+        'dark-surface-bright': '#453534',
+        'dark-surface-container-lowest': '#170B0A',
+        'dark-surface-container-low': '#261817',
+        'dark-surface-container': '#2A1C1B',
+        'dark-surface-container-high': '#352625',
+        'dark-surface-container-highest': '#41312F',
+        'dark-on-surface': '#F6DDDA',
+        'dark-surface-variant': '#59413E',
+        'dark-on-surface-variant': '#E1BFBB',
+        'dark-outline': '#A88A86',
+        'dark-outline-variant': '#59413E',
+        'dark-inverse-surface': '#F6DDDA',
+        'dark-inverse-on-surface': '#3C2D2B',
+        'dark-inverse-primary': '#B02D29',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'hover-lift': '180ms',
+        'panel-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'hover-lift': '0ms',
+        'panel-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'hover-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared LIMS App Shell Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-lg min-w-0">
+          <a href="../matrix-home/MatrixHome.html" class="shrink-0 flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+            <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hexagon</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">MaTRIx LIMS</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">PRODUCTION MIS LINKED</span>
+            </div>
+          </a>
+
+          <nav aria-label="LIMS navigation" class="hidden md:flex items-center gap-gutter-md">
+            <a href="../lims-dashboard/LabDashboard.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Dashboard</a>
+            <a href="../lims-heat-registry/HeatRegistry.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Heat Registry</a>
+            <a href="HeatDetail.html" aria-current="page" class="font-label text-label-md text-light-primary border-b-2 border-light-primary py-gutter-xs" data-design-text-token="label-md">Heat Record</a>
+            <a href="../lims-test-request/TestRequest.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Test Request</a>
+            <a href="../lims-pilot-melt/PilotMeltRequest.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Pilot Melt</a>
+            <a href="../lims-analytics/AnalyticsDecision.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Analytics</a>
+          </nav>
+        </div>
+
+        <div class="shrink-0 flex items-center gap-gutter-md">
+          <!-- COMPONENT: badge-mis-status -->
+          <span data-component-id="badge-mis-status" data-component-type="badge" data-component-variant="status" role="status" class="hidden lg:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant">
+            <span class="inline-block w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">MIS SYNC: LIVE</span>
+          </span>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="../lims-test-request/TestRequest.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary px-gutter-lg py-gutter-sm rounded transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">New Test Request</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+
+      <!-- Breadcrumb & Entity Header -->
+      <div class="flex flex-col gap-gutter-md">
+        <a href="../lims-heat-registry/HeatRegistry.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant hover:text-light-primary w-fit">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md">Back to Heat Registry</span>
+        </a>
+
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="font-mono text-mono-md px-gutter-sm py-gutter-xs rounded bg-light-primary/10 border border-light-primary/20 text-light-primary tabular-nums" data-design-text-token="mono-md">HT-2026-8841</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-secondary" data-design-text-token="mono-sm">UNIFIED HEAT RECORD</span>
+              <span id="shared-projects-badge" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">SHARED · 3 GPMS 2.0 PROJECTS</span>
+            </div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">API 5L X70 Hydrogen-Resistant Pipeline Steel</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">TSJ MIS (Tata Steel Jamshedpur · LD2 Caster) · Coil ID MIS-CL-9042 · All characterization and performance tests linked to this Heat Identity.</p>
+          </div>
+
+          <a href="../lims-test-request/TestRequest.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="shrink-0 inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-outline hover:bg-light-surface-container-low px-gutter-lg py-gutter-md rounded transition-colors duration-state-change w-fit">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">science</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Request Test for HT-2026-8841</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Production MIS Chemistry & Process Card -->
+      <section aria-label="Production MIS metadata" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-sm">
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Production MIS Cast &amp; Ladle Chemistry (wt.%)</span>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">CAST DATE: 2026-11-12</span>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">C</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">0.052%</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Mn</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">1.48%</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Nb</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">0.045%</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Ti</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">0.016%</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Si</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">0.24%</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">S</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">0.002%</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">COIL TEMP</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">585 °C</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">GAUGE</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">14.2 mm</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Unified Test & Sample Tabs -->
+      <section data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
+        <div role="tablist" aria-label="Unified Heat ID records" class="inline-flex flex-wrap items-center gap-gutter-xs border-b border-light-outline-variant pb-gutter-xs">
+          <button role="tab" id="tab-char-results" aria-selected="true" aria-controls="panel-char-results" tabindex="0" onclick="switchRecordTab(&#39;char-results&#39;)" class="record-tab px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Product Characterization (4)</span>
+          </button>
+
+          <button role="tab" id="tab-perf-results" aria-selected="false" aria-controls="panel-perf-results" tabindex="-1" onclick="switchRecordTab(&#39;perf-results&#39;)" class="record-tab px-gutter-md py-gutter-sm rounded bg-transparent text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Product Performance (3)</span>
+          </button>
+
+          <button role="tab" id="tab-samples" aria-selected="false" aria-controls="panel-samples" tabindex="-1" onclick="switchRecordTab(&#39;samples&#39;)" class="record-tab px-gutter-md py-gutter-sm rounded bg-transparent text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Linked Samples &amp; CCHP (4)</span>
+          </button>
+
+          <button role="tab" id="tab-shared-projects" aria-selected="false" aria-controls="panel-shared-projects" tabindex="-1" onclick="switchRecordTab(&#39;shared-projects&#39;)" class="record-tab px-gutter-md py-gutter-sm rounded bg-transparent text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span id="tab-shared-label" data-design-text-token="label-lg">Shared GPMS 2.0 Projects (3)</span>
+          </button>
+
+          <button role="tab" id="tab-raw-archives" aria-selected="false" aria-controls="panel-raw-archives" tabindex="-1" onclick="switchRecordTab(&#39;raw-archives&#39;)" class="record-tab px-gutter-md py-gutter-sm rounded bg-transparent text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Raw Data &amp; Archives (4)</span>
+          </button>
+        </div>
+
+        <!-- Panel 1: Product Characterization -->
+        <div role="tabpanel" id="panel-char-results" aria-labelledby="tab-char-results" tabindex="0" class="record-panel bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                  <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Test Method</th>
+                  <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Sample &amp; Stage</th>
+                  <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Key Result</th>
+                  <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Researcher &amp; Date</th>
+                  <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">FE-SEM / EBSD Microstructure</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Product Characterization Group · Zeiss Supra 55</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">SMP-8841-A1</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">After Hot Rolling</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">Acicular ferrite 78% · Avg grain 4.2 µm</td>
+                  <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dr. A. Pathak · 2026-11-18</td>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">REPORT ATTACHED</span>
+                      <a href="../lims-test-request/TestRequest.html" class="font-label text-label-sm text-light-primary hover:underline w-fit">Repeat Sample Analysis</a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">TEM Nanoprecipitate Sizing</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Product Characterization Group · FEI Titan</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">SMP-8841-A1</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">R&amp;D Gleeble Simulator (Prod. Dev. Group)</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">NbC mean diameter 6.8 nm</td>
+                  <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">R. Deshmukh · 2026-11-21</td>
+                  <td class="py-gutter-md px-gutter-lg"><span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">REPORT ATTACHED</span></td>
+                </tr>
+                <tr>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">XRD Retained Austenite &amp; Texture</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Product Characterization Group · Bruker D8</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">SMP-8841-B2</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">After Cold Rolling</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">RA &lt; 1.2% · Uniform {112}&lt;110&gt;</td>
+                  <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">K. Nair · 2026-11-24</td>
+                  <td class="py-gutter-md px-gutter-lg"><span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">REPORT ATTACHED</span></td>
+                </tr>
+                <tr>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">3D Atom Probe Tomography (APT)</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">External Lab · IIT Madras (EXT-IITM-2026-08)</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">SMP-8841-A1</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">R&amp;D Gleeble Simulator · GPMS-2026-104</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">Nb/C segregation 2.4 at.% at grain boundary</td>
+                  <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">IIT Madras · 2026-12-08</td>
+                  <td class="py-gutter-md px-gutter-lg"><span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">REPORT ATTACHED</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Panel 2: Product Performance -->
+        <div role="tabpanel" id="panel-perf-results" aria-labelledby="tab-perf-results" tabindex="0" hidden class="record-panel bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                  <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Performance Standard</th>
+                  <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Sample &amp; Stage</th>
+                  <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Measured Output</th>
+                  <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Researcher &amp; Date</th>
+                  <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Hydrogen Permeation (ISO 17081)</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Surface &amp; Coating Group · Devanathan Cell</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">SMP-8841-A1</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Plant Annealing</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">D_eff = 1.4 × 10⁻¹⁰ m²/s · Pass</td>
+                  <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dr. A. Pathak · 2026-11-28</td>
+                  <td class="py-gutter-md px-gutter-lg"><span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">REPORT ATTACHED</span></td>
+                </tr>
+                <tr>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Uniaxial Tensile (ASTM E8)</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Product Application Group · Instron 250 kN</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">SMP-8841-B2</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">After Hot Rolling</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">YS 512 MPa · UTS 608 MPa · El 24.5%</td>
+                  <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">S. Chatterjee · 2026-11-29</td>
+                  <td class="py-gutter-md px-gutter-lg"><span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">REPORT ATTACHED</span></td>
+                </tr>
+                <tr>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Phased-Array UT &amp; Weld SSRT</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">NDT &amp; Welding Groups · Autoclave + PAUT</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg">
+                    <div class="flex flex-col">
+                      <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">CCHP-2026-4418</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Customer Forming · Scientific Services</span>
+                    </div>
+                  </td>
+                  <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">RA ratio 0.94 in 100 bar H₂ · Zero flaws</td>
+                  <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Scientific Services · 2026-12-03</td>
+                  <td class="py-gutter-md px-gutter-lg"><span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">REPORT ATTACHED</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Panel 3: Linked Samples & CCHP -->
+        <div role="tabpanel" id="panel-samples" aria-labelledby="tab-samples" tabindex="0" hidden class="record-panel grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">SMP-8841-A1</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Head-End Transverse Coupon</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">After Hot Rolling &amp; R&amp;D Gleeble Simulator · Assigned to FE-SEM, TEM, and ISO 17081.</p>
+          </article>
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">SMP-8841-B2</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Mid-Width Longitudinal Strip</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">After Cold Rolling · Assigned to XRD texture and ASTM E8 tensile testing.</p>
+          </article>
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">SMP-8841-C1</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Plant Annealed Weld Coupon</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Plant Annealing · Extracted from longitudinal weld for H₂ embrittlement baseline.</p>
+          </article>
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-low border border-light-primary/30 rounded p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">CCHP-2026-4418</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Customer Forming Defect Sample</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Coil MIS-CL-9042 · Collected after customer forming/bending · Scientific Services CCHP auto-linked.</p>
+          </article>
+        </div>
+
+        <!-- Panel 4: Shared GPMS 2.0 Projects -->
+        <div role="tabpanel" id="panel-shared-projects" aria-labelledby="tab-shared-projects" tabindex="0" hidden class="record-panel flex flex-col gap-gutter-lg">
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-lg flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs flex-1">
+              <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Share Heat Test Data with Another GPMS 2.0 Project</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Grant collaborating researchers access to HT-2026-8841 results to avoid duplicate testing or redundant pilot melts.</span>
+            </div>
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm">
+              <select id="share-gpms-select" aria-label="Select GPMS 2.0 project to share with" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-sm font-body text-body-sm focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <option value="GPMS-2026-131|Offshore Sour-Gas Weldability">GPMS-2026-131 · Offshore Sour-Gas Weldability</option>
+                <option value="GPMS-2026-142|Hydrogen Pipeline Fracture Mechanics">GPMS-2026-142 · Hydrogen Pipeline Fracture Mechanics</option>
+                <option value="GPMS-2026-089|Next-Gen UHSS DP980/1180 Formability">GPMS-2026-089 · Next-Gen UHSS DP980/1180 Formability</option>
+              </select>
+              <input id="share-researcher-input" type="text" aria-label="Collaborating researcher name" placeholder="Researcher (e.g., Dr. P. Sen)" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-sm font-body text-body-sm focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <button type="button" onclick="shareWithGpmsProject()" class="shrink-0 inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary hover:bg-light-primary-container px-gutter-md py-gutter-sm rounded font-label text-label-md transition-colors duration-state-change cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>
+                <span data-design-text-token="label-md">Share Heat Data</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                    <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">GPMS 2.0 Project ID</th>
+                    <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Project Title</th>
+                    <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Researcher</th>
+                    <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Shared Scope</th>
+                    <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Linked Date</th>
+                  </tr>
+                </thead>
+                <tbody id="shared-projects-tbody" class="divide-y divide-light-outline-variant">
+                  <tr>
+                    <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">GPMS-2026-104</td>
+                    <td class="py-gutter-md px-gutter-lg font-title text-title-md text-light-on-surface" data-design-text-token="title-md">H₂-Resistant Sour Service Linepipe</td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dr. A. Pathak</td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Originator · All Characterization &amp; H₂ Tests</td>
+                    <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">2026-11-18</td>
+                  </tr>
+                  <tr>
+                    <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">GPMS-2026-098</td>
+                    <td class="py-gutter-md px-gutter-lg font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Nb-Ti Precipitate Pinning in TMCP Steels</td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">R. Deshmukh</td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Shared · TEM &amp; EBSD Microstructure</td>
+                    <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">2026-11-26</td>
+                  </tr>
+                  <tr>
+                    <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">GPMS-2026-119</td>
+                    <td class="py-gutter-md px-gutter-lg font-title text-title-md text-light-on-surface" data-design-text-token="title-md">High-Pressure H₂ Transmission Qualification</td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">S. Chatterjee</td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Shared · ISO 17081 &amp; SSRT Baseline</td>
+                    <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">2026-12-05</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 5: Raw Data & Big-Data Archives -->
+        <div role="tabpanel" id="panel-raw-archives" aria-labelledby="tab-raw-archives" tabindex="0" hidden class="record-panel flex flex-col gap-gutter-lg">
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">LIMS Raw Data &amp; Compressed Big-Data Retention</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Standard raw datasets stay online in MaTRIx; large 3D/4D-STEM/APT files are stored in compressed format until the linked GPMS 2.0 project completes.</span>
+            </div>
+            <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-secondary tabular-nums" data-design-text-token="mono-sm">27.7 GB ARCHIVED · ZSTD</span>
+          </div>
+
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                    <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Dataset &amp; Format</th>
+                    <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Linked Test &amp; Sample</th>
+                    <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Size &amp; Compression</th>
+                    <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Retention Policy</th>
+                    <th class="py-gutter-md px-gutter-lg font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Storage State</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr>
+                    <td class="py-gutter-md px-gutter-lg">
+                      <div class="flex flex-col">
+                        <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">HT8841_EBSD_Scan.ctf</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Standard Raw Data</span>
+                      </div>
+                    </td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">FE-SEM / EBSD · SMP-8841-A1</td>
+                    <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">142 MB · Uncompressed</td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Permanent MaTRIx LIMS Record</td>
+                    <td class="py-gutter-md px-gutter-lg"><span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">ONLINE · READY</span></td>
+                  </tr>
+                  <tr>
+                    <td class="py-gutter-md px-gutter-lg">
+                      <div class="flex flex-col">
+                        <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">HT8841_APT_3D_Vol.tar.zst</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Compressed Big-Data Archive</span>
+                      </div>
+                    </td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">3D APT (IIT Madras) · SMP-8841-A1</td>
+                    <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">18.4 GB · ZSTD (68% saved)</td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Until GPMS-2026-104 completion (2027-09-30)</td>
+                    <td class="py-gutter-md px-gutter-lg">
+                      <button type="button" onclick="toggleArchiveStage(this)" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-low text-light-primary hover:bg-light-surface-container cursor-pointer">
+                        COMPRESSED · STAGE
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-gutter-md px-gutter-lg">
+                      <div class="flex flex-col">
+                        <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">HT8841_TEM_4DSTEM.tar.zst</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Compressed Big-Data Archive</span>
+                      </div>
+                    </td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">TEM Nanoprecipitates · SMP-8841-A1</td>
+                    <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">9.2 GB · ZSTD (61% saved)</td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Until GPMS-2026-098 completion (2027-06-15)</td>
+                    <td class="py-gutter-md px-gutter-lg">
+                      <button type="button" onclick="toggleArchiveStage(this)" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-low text-light-primary hover:bg-light-surface-container cursor-pointer">
+                        COMPRESSED · STAGE
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-gutter-md px-gutter-lg">
+                      <div class="flex flex-col">
+                        <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">HT8841_Instron_E8_Raw.csv</span>
+                        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Standard Raw Data</span>
+                      </div>
+                    </td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Uniaxial Tensile · SMP-8841-B2</td>
+                    <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">4.8 MB · CSV Raw</td>
+                    <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Permanent MaTRIx LIMS Record</td>
+                    <td class="py-gutter-md px-gutter-lg"><span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">ONLINE · READY</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared LIMS Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tata Steel R&amp;D MaTRIx · Integrated Laboratory Management System</span>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">PRODUCTION MIS · ISO/IEC 17025</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function switchRecordTab(key) {
+      var keys = ['char-results', 'perf-results', 'samples', 'shared-projects', 'raw-archives'];
+      keys.forEach(function (k) {
+        var tab = document.getElementById('tab-' + k);
+        var panel = document.getElementById('panel-' + k);
+        if (!tab || !panel) return;
+        var active = k === key;
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        tab.setAttribute('tabindex', active ? '0' : '-1');
+        if (active) {
+          tab.classList.add('bg-light-primary', 'text-light-on-primary');
+          tab.classList.remove('bg-transparent', 'text-light-on-surface-variant');
+          panel.removeAttribute('hidden');
+        } else {
+          tab.classList.remove('bg-light-primary', 'text-light-on-primary');
+          tab.classList.add('bg-transparent', 'text-light-on-surface-variant');
+          panel.setAttribute('hidden', '');
+        }
+      });
+    }
+
+    function toggleArchiveStage(btn) {
+      btn.textContent = 'STAGED FOR ANALYSIS';
+      btn.classList.remove('text-light-primary');
+      btn.classList.add('text-light-secondary');
+      btn.disabled = true;
+    }
+
+    function shareWithGpmsProject() {
+      var select = document.getElementById('share-gpms-select');
+      var parts = select.value.split('|');
+      var projectId = parts[0];
+      var projectTitle = parts[1] || '';
+      var researcherInput = document.getElementById('share-researcher-input');
+      var researcher = researcherInput.value.trim() || 'Dr. P. Sen';
+      var tbody = document.getElementById('shared-projects-tbody');
+      var tr = document.createElement('tr');
+      tr.innerHTML =
+        '<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-secondary tabular-nums">' + projectId + '</td>' +
+        '<td class="py-gutter-md px-gutter-lg font-title text-title-md text-light-on-surface">' + projectTitle + '</td>' +
+        '<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant">' + researcher + '</td>' +
+        '<td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface">Shared · Full Heat ID Dataset</td>' +
+        '<td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2026-12-21</td>';
+      tbody.appendChild(tr);
+      researcherInput.value = '';
+      var count = tbody.querySelectorAll('tr').length;
+      document.getElementById('tab-shared-label').textContent = 'Shared GPMS 2.0 Projects (' + count + ')';
+      document.getElementById('shared-projects-badge').textContent = 'SHARED · ' + count + ' GPMS 2.0 PROJECTS';
+    }
+  </script>
+
+
+
+</body></html>

@@ -1,0 +1,536 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaTRIx LIMS — Side-by-Side Process Flowchart &amp; UI Specification</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1dec3ada2ca8e4b4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#760009',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#991B1B',
+        'light-on-primary-container': '#FFAAA1',
+        'light-secondary': '#4059AA',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8FA7FE',
+        'light-on-secondary-container': '#1D3989',
+        'light-tertiary': '#003A5C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00527F',
+        'light-on-tertiary-container': '#8CC5F8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#261817',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#EED4D1',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EF',
+        'light-surface-container': '#FFE9E6',
+        'light-surface-container-high': '#FCE2DF',
+        'light-surface-container-highest': '#F6DDDA',
+        'light-on-surface': '#261817',
+        'light-surface-variant': '#FEDAD6',
+        'light-on-surface-variant': '#59413E',
+        'light-outline': '#8D706D',
+        'light-outline-variant': '#E1BFBB',
+        'light-inverse-surface': '#3C2D2B',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4AC',
+        'dark-primary': '#FFB4AC',
+        'dark-on-primary': '#690007',
+        'dark-primary-container': '#991B1B',
+        'dark-on-primary-container': '#FFAAA1',
+        'dark-secondary': '#B6C4FF',
+        'dark-on-secondary': '#05297A',
+        'dark-secondary-container': '#264191',
+        'dark-on-secondary-container': '#9DB2FF',
+        'dark-tertiary': '#94CCFF',
+        'dark-on-tertiary': '#003352',
+        'dark-tertiary-container': '#00527F',
+        'dark-on-tertiary-container': '#8CC5F8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100F',
+        'dark-on-background': '#F6DDDA',
+        'dark-surface': '#1D100F',
+        'dark-surface-dim': '#1D100F',
+        'dark-surface-bright': '#453534',
+        'dark-surface-container-lowest': '#170B0A',
+        'dark-surface-container-low': '#261817',
+        'dark-surface-container': '#2A1C1B',
+        'dark-surface-container-high': '#352625',
+        'dark-surface-container-highest': '#41312F',
+        'dark-on-surface': '#F6DDDA',
+        'dark-surface-variant': '#59413E',
+        'dark-on-surface-variant': '#E1BFBB',
+        'dark-outline': '#A88A86',
+        'dark-outline-variant': '#59413E',
+        'dark-inverse-surface': '#F6DDDA',
+        'dark-inverse-on-surface': '#3C2D2B',
+        'dark-inverse-primary': '#B02D29',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'hover-lift': '180ms',
+        'panel-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'hover-lift': '0ms',
+        'panel-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'hover-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared LIMS App Shell Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-lg min-w-0">
+          <a href="../matrix-home/MatrixHome.html" class="shrink-0 flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+            <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hexagon</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">MaTRIx LIMS</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">PRODUCTION MIS LINKED</span>
+            </div>
+          </a>
+
+          <nav aria-label="LIMS navigation" class="hidden md:flex items-center gap-gutter-md">
+            <a href="../lims-dashboard/LabDashboard.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Dashboard</a>
+            <a href="../lims-heat-registry/HeatRegistry.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Heat Registry</a>
+            <a href="../lims-heat-detail/HeatDetail.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Heat Record</a>
+            <a href="../lims-test-request/TestRequest.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Test Request</a>
+            <a href="../lims-pilot-melt/PilotMeltRequest.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Pilot Melt</a>
+            <a href="../lims-analytics/AnalyticsDecision.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change" data-design-text-token="label-md">Analytics</a>
+          </nav>
+        </div>
+
+        <div class="shrink-0 flex items-center gap-gutter-md">
+          <!-- COMPONENT: badge-mis-status -->
+          <span data-component-id="badge-mis-status" data-component-type="badge" data-component-variant="status" role="status" class="hidden lg:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant">
+            <span class="inline-block w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">MIS SYNC: LIVE</span>
+          </span>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="../lims-test-request/TestRequest.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary px-gutter-lg py-gutter-sm rounded transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">New Test Request</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+
+      <!-- Page Header -->
+      <section class="flex flex-col gap-gutter-xs">
+        <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">SYSTEM ARCHITECTURE &amp; UX BLUEPRINT · AD SSO + MIS + GPMS 2.0 + EQBS/LIMS</span>
+        <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">End-to-End Request Flowchart &amp; Side-by-Side UI</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">Unified workflow mapping Active Directory authentication, Heat ID resolution (TSK, TSM, TSJ, TRD), GPMS 2.0 or objective fallback, EQBS/LIMS multi-group allotment, automated notifications, and relational database storage.</p>
+      </section>
+
+      <!-- Three-Perspective Synthesis Bar -->
+      <section aria-label="Three-perspective architecture synthesis" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">01 · UX &amp; EFFICIENCY</span>
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Progressive Disclosure</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">AD SSO pre-fills researcher identity; dynamic dropdowns reveal TRD chemistry tolerances or GPMS fallback objectives only when triggered.</p>
+        </article>
+
+        <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">02 · SYSTEMS &amp; DATA</span>
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">API &amp; Relational Linkage</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Live connectors to AD SSO, TSK/TSM/TSJ Production MIS, GPMS 2.0, and EQBS/LIMS anchor every result to Heat ID + Personal No.</p>
+        </article>
+
+        <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">03 · COMPLIANCE &amp; EXCEPTIONS</span>
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Fallback &amp; Multi-Allotment</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Captures non-GPMS objectives (PoC, CCHP, Benchmark), routes TRD new-heat requests, and notifies multiple labs simultaneously.</p>
+        </article>
+      </section>
+
+      <!-- Side-by-Side Split: Left Flowchart | Right Interactive UI Screen -->
+      <section aria-label="Side-by-side process flowchart and interactive UI" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- LEFT 5 COLS: Process Flowchart -->
+        <div class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">1. Process Flowchart</span>
+            <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">CLICK STEP TO FOCUS</span>
+          </div>
+
+          <div class="flex flex-col items-stretch gap-gutter-xs">
+            <!-- Step 1 -->
+            <button type="button" onclick="focusStep(1)" class="flow-node text-left p-gutter-md rounded border border-light-secondary bg-light-surface-container-low flex flex-col gap-gutter-xs cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-secondary">STEP 1 · START / AUTH</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">AD SSO</span>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface">Fetch Name &amp; Personal No. from Tata Steel AD ID</span>
+            </button>
+
+            <div class="flex justify-center text-light-outline"><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span></div>
+
+            <!-- Step 2 -->
+            <button type="button" onclick="focusStep(2)" class="flow-node text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-primary">STEP 2 · HEAT ID SOURCE</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">BRANCH</span>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface">Select Source: TSK / TSM / TSJ (MIS) vs. TRD (R&amp;D)</span>
+              <span id="flow-heat-branch" class="font-mono text-mono-sm text-light-secondary">ACTIVE: TSK/TSM/TSJ → Plant MIS Dropdown</span>
+            </button>
+
+            <div class="flex justify-center text-light-outline"><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span></div>
+
+            <!-- Step 3 -->
+            <button type="button" onclick="focusStep(3)" class="flow-node text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-primary">STEP 3 · PROJECT / OBJECTIVE</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">GPMS 2.0</span>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface">GPMS 2.0 Project ID available?</span>
+              <span id="flow-project-branch" class="font-mono text-mono-sm text-light-secondary">YES → Auto-fetch GPMS 2.0 Metadata</span>
+            </button>
+
+            <div class="flex justify-center text-light-outline"><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span></div>
+
+            <!-- Step 4 -->
+            <button type="button" onclick="focusStep(4)" class="flow-node text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-secondary">STEP 4 · LAB ALLOTMENT</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">EQBS / LIMS</span>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface">Allot to R&amp;D Groups (PDG/SCG/MCG/PAG/WJG), Plant QA (TSK/TSM/TSJ), or External (CSIR/IIT/Foreign)</span>
+            </button>
+
+            <div class="flex justify-center text-light-outline"><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span></div>
+
+            <!-- Step 5 -->
+            <button type="button" onclick="focusStep(5)" class="flow-node text-left p-gutter-md rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-secondary">STEP 5 · NOTIFY &amp; LOG</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">DB COMMIT</span>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface">Notify Lab In-charge &amp; Associate → Store Test Data linked to Heat ID, AD ID &amp; Project</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT 7 COLS: Corresponding Interactive UI Screen -->
+        <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">2. Corresponding User Interface Screen</span>
+            <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">INTERACTIVE WIREFRAME</span>
+          </div>
+
+          <!-- UI Section 1: AD SSO Profile -->
+          <div id="ui-step-1" class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-secondary">STEP 1 · AUTHENTICATED TATA STEEL AD PROFILE</span>
+              <span class="font-label text-label-md text-light-on-surface">Researcher: Dr. A. Pathak · Personal No: 118492 · AD: a.pathak@tatasteel.com</span>
+            </div>
+            <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-secondary">AD SSO VERIFIED</span>
+          </div>
+
+          <!-- UI Section 2: Heat ID Source & Dynamic Dropdown -->
+          <div id="ui-step-2" class="p-gutter-md rounded border border-light-outline-variant flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm text-light-primary">STEP 2 · SAMPLE SOURCE &amp; HEAT ID SELECTION</span>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="wf-source" class="font-label text-label-sm text-light-on-surface">Sample Source</label>
+                <select id="wf-source" onchange="syncWorkflowSource()" class="rounded border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <option value="TSK">TSK — Tata Steel Kalinganagar (MIS)</option>
+                  <option value="TSM">TSM — Tata Steel Meramandali (MIS)</option>
+                  <option value="TSJ">TSJ — Tata Steel Jamshedpur (MIS)</option>
+                  <option value="TRD">TRD — Tata Steel R&amp;D Laboratory</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="wf-heat" class="font-label text-label-sm text-light-on-surface">Heat ID Dropdown</label>
+                <select id="wf-heat" onchange="syncTrdNewHeat()" class="rounded border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <option value="TSK-2026-8744">TSK-2026-8744 (DP780 · CRM)</option>
+                  <option value="TSK-2026-8790">TSK-2026-8790 (API X70 · HSM)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- TRD New Heat Creation Chemistry & Tolerances Panel -->
+            <div id="wf-trd-panel" hidden class="p-gutter-md rounded bg-light-surface-container-low border border-light-primary/30 flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-primary">New TRD Heat ID Creation — Target Alloy &amp; Permissible Range</span>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">C (wt.%)</span>
+                  <input type="text" value="0.050 ± 0.005" aria-label="Target Carbon range" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-mono text-mono-sm tabular-nums focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">Mn (wt.%)</span>
+                  <input type="text" value="1.50 ± 0.05" aria-label="Target Manganese range" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-mono text-mono-sm tabular-nums focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">Nb (wt.%)</span>
+                  <input type="text" value="0.045 ± 0.004" aria-label="Target Niobium range" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-mono text-mono-sm tabular-nums focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">S max (wt.%)</span>
+                  <input type="text" value="≤ 0.002" aria-label="Max Sulfur" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-mono text-mono-sm tabular-nums focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- UI Section 3: GPMS 2.0 Project ID or Fallback Objective -->
+          <div id="ui-step-3" class="p-gutter-md rounded border border-light-outline-variant flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm text-light-primary">STEP 3 · GPMS 2.0 PROJECT ID OR FALLBACK OBJECTIVE</span>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="wf-gpms" class="font-label text-label-sm text-light-on-surface">GPMS 2.0 Project ID</label>
+              <select id="wf-gpms" onchange="syncGpmsFallback()" class="rounded border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <option value="GPMS-2026-104">GPMS-2026-104 · H₂-Resistant Sour Service Linepipe (Fetched)</option>
+                <option value="GPMS-2026-089">GPMS-2026-089 · Next-Gen UHSS DP780/980 Formability (Fetched)</option>
+                <option value="UNAVAILABLE">Not Available in GPMS 2.0 — Enter Testing Objective</option>
+              </select>
+            </div>
+
+            <div id="wf-objective-panel" hidden class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="wf-obj-type" class="font-label text-label-sm text-light-on-surface">Objective Category</label>
+                <select id="wf-obj-type" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-body text-body-sm focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <option>Product Development Pre-Work</option>
+                  <option>Proof of Concept (R&amp;D Innovation Council / Idea Log)</option>
+                  <option>Customer Complaint / External Failure Analysis</option>
+                  <option>Benchmark Sample Analysis (Customer / Competitor)</option>
+                </select>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="wf-obj-ref" class="font-label text-label-sm text-light-on-surface">Idea Log / Complaint No. / Source</label>
+                <input id="wf-obj-ref" type="text" placeholder="e.g., IDEA-2026-412 or CCHP-2026-4418" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-mono text-mono-sm focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              </div>
+            </div>
+          </div>
+
+          <!-- UI Section 4: EQBS / LIMS Multi-Group Allotment -->
+          <div id="ui-step-4" class="p-gutter-md rounded border border-light-outline-variant flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm text-light-secondary">STEP 4 · EQBS / LIMS MULTI-LAB ALLOTMENT</span>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+              <label class="flex items-center gap-gutter-xs p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                <input type="checkbox" checked onchange="updateDbPreview()" class="lab-chk rounded border-light-primary text-light-primary focus:ring-light-primary" value="PDG (Product Dev)">
+                <span class="font-body text-body-sm">PDG · Product Dev</span>
+              </label>
+              <label class="flex items-center gap-gutter-xs p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                <input type="checkbox" onchange="updateDbPreview()" class="lab-chk rounded border-light-primary text-light-primary focus:ring-light-primary" value="SCG (Surface Coating)">
+                <span class="font-body text-body-sm">SCG · Surface Coating</span>
+              </label>
+              <label class="flex items-center gap-gutter-xs p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                <input type="checkbox" checked onchange="updateDbPreview()" class="lab-chk rounded border-light-primary text-light-primary focus:ring-light-primary" value="MCG (Material Char)">
+                <span class="font-body text-body-sm">MCG · Material Char</span>
+              </label>
+              <label class="flex items-center gap-gutter-xs p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                <input type="checkbox" onchange="updateDbPreview()" class="lab-chk rounded border-light-primary text-light-primary focus:ring-light-primary" value="PAG (Product App)">
+                <span class="font-body text-body-sm">PAG · Product App</span>
+              </label>
+              <label class="flex items-center gap-gutter-xs p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                <input type="checkbox" onchange="updateDbPreview()" class="lab-chk rounded border-light-primary text-light-primary focus:ring-light-primary" value="WJG (Welding &amp; Joining)">
+                <span class="font-body text-body-sm">WJG · Welding &amp; Joining</span>
+              </label>
+              <label class="flex items-center gap-gutter-xs p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                <input type="checkbox" onchange="updateDbPreview()" class="lab-chk rounded border-light-primary text-light-primary focus:ring-light-primary" value="Plant QA / External (CSIR/IIT)">
+                <span class="font-body text-body-sm">QA / CSIR / IIT Lab</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- UI Section 5: Automated Notifications & Database Linkage -->
+          <div id="ui-step-5" class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-secondary">STEP 5 · NOTIFICATIONS &amp; DATABASE RECORD LINKAGE</span>
+              <span class="font-mono text-mono-sm text-light-primary">AUTO-DISPATCH READY</span>
+            </div>
+            <p id="wf-db-preview" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">
+              DB_LINK: Heat=TSK-2026-8744 | AD=118492 (Dr. A. Pathak) | Project=GPMS-2026-104 | Notify=PDG, MCG In-charge &amp; Associates
+            </p>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Shared LIMS Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tata Steel R&amp;D MaTRIx · Integrated Laboratory Management System</span>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">PRODUCTION MIS · ISO/IEC 17025</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    var heatCatalog = {
+      TSK: ['TSK-2026-8744 (DP780 · CRM)', 'TSK-2026-8790 (API X70 · HSM)'],
+      TSM: ['TSM-2026-8612 (API X70 · HSM)', 'TSM-2026-8810 (E350 · Structural)'],
+      TSJ: ['TSJ-2026-8841 (API X70 · LD2)', 'TSJ-2026-8715 (E350 · LD1)'],
+      TRD: ['+ New TRD Heat ID Creation Request', 'R-20261218-02 (Historical X70 Pilot)', 'R-20261215-01 (Historical DP780 Pilot)']
+    };
+
+    function focusStep(n) {
+      for (var i = 1; i <= 5; i++) {
+        var el = document.getElementById('ui-step-' + i);
+        if (i === n) {
+          el.classList.add('ring-2', 'ring-light-primary');
+        } else {
+          el.classList.remove('ring-2', 'ring-light-primary');
+        }
+      }
+    }
+
+    function syncWorkflowSource() {
+      var src = document.getElementById('wf-source').value;
+      var heatSel = document.getElementById('wf-heat');
+      heatSel.innerHTML = '';
+      (heatCatalog[src] || []).forEach(function (label) {
+        var opt = document.createElement('option');
+        opt.value = label.split(' ')[0] === '+' ? 'NEW_TRD' : label.split(' ')[0];
+        opt.textContent = label;
+        heatSel.appendChild(opt);
+      });
+      document.getElementById('flow-heat-branch').textContent =
+        src === 'TRD'
+          ? 'ACTIVE: TRD → Historical Heats + New Heat ID Request'
+          : 'ACTIVE: ' + src + ' → Plant Production MIS Dropdown';
+      syncTrdNewHeat();
+    }
+
+    function syncTrdNewHeat() {
+      var heatVal = document.getElementById('wf-heat').value;
+      var trdPanel = document.getElementById('wf-trd-panel');
+      if (heatVal === 'NEW_TRD') {
+        trdPanel.removeAttribute('hidden');
+      } else {
+        trdPanel.setAttribute('hidden', '');
+      }
+      updateDbPreview();
+    }
+
+    function syncGpmsFallback() {
+      var gpms = document.getElementById('wf-gpms').value;
+      var objPanel = document.getElementById('wf-objective-panel');
+      if (gpms === 'UNAVAILABLE') {
+        objPanel.removeAttribute('hidden');
+        document.getElementById('flow-project-branch').textContent = 'NO → Capture Pre-Work / PoC / CCHP / Benchmark Objective';
+      } else {
+        objPanel.setAttribute('hidden', '');
+        document.getElementById('flow-project-branch').textContent = 'YES → Auto-fetch GPMS 2.0 Metadata';
+      }
+      updateDbPreview();
+    }
+
+    function updateDbPreview() {
+      var heat = document.getElementById('wf-heat').value;
+      var gpms = document.getElementById('wf-gpms').value;
+      var labs = [];
+      document.querySelectorAll('.lab-chk:checked').forEach(function (c) {
+        labs.push(c.value.split(' ')[0]);
+      });
+      document.getElementById('wf-db-preview').textContent =
+        'DB_LINK: Heat=' + heat + ' | AD=118492 (Dr. A. Pathak) | Project=' +
+        (gpms === 'UNAVAILABLE' ? 'OBJECTIVE_FALLBACK' : gpms) +
+        ' | Notify=' + (labs.length ? labs.join(', ') : 'Select Lab') + ' In-charge & Associates';
+    }
+  </script>
+
+
+
+</body></html>

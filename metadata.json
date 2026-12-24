@@ -1,0 +1,6 @@
+{
+  "name": "Tata Steel R&D MaTRIx LIMS",
+  "description": "Integrated laboratory management system, heat registry, test request workflow, R&D pilot melt planner, cross-heat analytics, and public R&D portal for Tata Steel R&D MaTRIx.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

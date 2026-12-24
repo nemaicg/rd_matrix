@@ -1,0 +1,707 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tata Steel R&amp;D MaTRIx — Integrated Material Research Laboratory</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1dec3ada2ca8e4b4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#760009',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#991B1B',
+        'light-on-primary-container': '#FFAAA1',
+        'light-secondary': '#4059AA',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8FA7FE',
+        'light-on-secondary-container': '#1D3989',
+        'light-tertiary': '#003A5C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00527F',
+        'light-on-tertiary-container': '#8CC5F8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#261817',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#EED4D1',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EF',
+        'light-surface-container': '#FFE9E6',
+        'light-surface-container-high': '#FCE2DF',
+        'light-surface-container-highest': '#F6DDDA',
+        'light-on-surface': '#261817',
+        'light-surface-variant': '#FEDAD6',
+        'light-on-surface-variant': '#59413E',
+        'light-outline': '#8D706D',
+        'light-outline-variant': '#E1BFBB',
+        'light-inverse-surface': '#3C2D2B',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4AC',
+        'dark-primary': '#FFB4AC',
+        'dark-on-primary': '#690007',
+        'dark-primary-container': '#991B1B',
+        'dark-on-primary-container': '#FFAAA1',
+        'dark-secondary': '#B6C4FF',
+        'dark-on-secondary': '#05297A',
+        'dark-secondary-container': '#264191',
+        'dark-on-secondary-container': '#9DB2FF',
+        'dark-tertiary': '#94CCFF',
+        'dark-on-tertiary': '#003352',
+        'dark-tertiary-container': '#00527F',
+        'dark-on-tertiary-container': '#8CC5F8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100F',
+        'dark-on-background': '#F6DDDA',
+        'dark-surface': '#1D100F',
+        'dark-surface-dim': '#1D100F',
+        'dark-surface-bright': '#453534',
+        'dark-surface-container-lowest': '#170B0A',
+        'dark-surface-container-low': '#261817',
+        'dark-surface-container': '#2A1C1B',
+        'dark-surface-container-high': '#352625',
+        'dark-surface-container-highest': '#41312F',
+        'dark-on-surface': '#F6DDDA',
+        'dark-surface-variant': '#59413E',
+        'dark-on-surface-variant': '#E1BFBB',
+        'dark-outline': '#A88A86',
+        'dark-outline-variant': '#59413E',
+        'dark-inverse-surface': '#F6DDDA',
+        'dark-inverse-on-surface': '#3C2D2B',
+        'dark-inverse-primary': '#B02D29',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'hover-lift': '180ms',
+        'panel-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'hover-lift': '0ms',
+        'panel-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'hover-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Site Navigation -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+          <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hexagon</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">MaTRIx</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">TATA STEEL R&amp;D</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#programs" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Research Programs</a>
+          <a href="#characterization" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Instrumentation</a>
+          <a href="#partners" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">MaterialNEXT</a>
+          <a href="#centres" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Global Centres</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openInquiryModal()" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary px-gutter-lg py-gutter-sm rounded transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Request Lab Testing</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Full-Bleed Industrial Hero -->
+      <section class="relative bg-dark-surface text-dark-on-surface overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDjmQg3oJMTYgNMVVmDXK4UBkRs7iTHA3jIlIif90N5ze_izcQOV7O5MhcmlssBnCb6s6g769YF9Jzy_U6SKnUgetSMDtgGL0SeT13Ufk-rAMdkP1Z9rZ8eGgSjsQvb1XBA_RFJbrgaDj6OypkgwAL8zHiJD4xyMKYTqC61doBB9st5jv_dpa6kAHViB20SkpEQbmCYo7Fg3vPtGdNBDdi5aftH5gWGAi60zq7BgWjDhtZuRFLWQQke4qk" alt="Tata Steel Jamshedpur R&amp;D — Dr. J.J. Irani Center for R&amp;D and Research &amp; Control Laboratory building" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="a67bd7e43a62a670===../../uploads/uploaded_image-b13dbe.png">
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/90 to-dark-surface/45" aria-hidden="true"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-page-margin py-section-lg flex flex-col gap-section">
+          <div class="max-w-2xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">
+                <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">ISO/IEC 17025 · JAMSHEDPUR &amp; EUROPE</span>
+              </span>
+            </div>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">Atomic precision to plant-scale steel.</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty max-w-prose">MaTRIx unites sub-micron characterization, multiscale computational metallurgy, and pilot rolling lines to co-develop hydrogen-ready, ultra-high-strength, and circular steels with industrial partners.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="#programs" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary px-gutter-lg py-gutter-md rounded transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Explore Research Programs</span>
+              </a>
+
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#characterization" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-highest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary px-gutter-lg py-gutter-md rounded transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">science</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">View Lab Capabilities</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Key Telemetry Strip -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg pt-gutter-xl border-t border-dark-outline-variant max-w-3xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-headline text-headline-lg text-dark-on-surface tabular-nums" data-design-text-token="headline-lg">1,000+</span>
+              <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Metallurgists &amp; process researchers</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-headline text-headline-lg text-dark-on-surface tabular-nums" data-design-text-token="headline-lg">&gt; 900 MPa</span>
+              <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Validated automotive UHSS grades</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-headline text-headline-lg text-dark-on-surface tabular-nums" data-design-text-token="headline-lg">4 Centres</span>
+              <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Jamshedpur, IJmuiden, Rotherham, Teesside</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sticky Sub-Navigation -->
+      <nav aria-label="Section navigation" class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg overflow-x-auto">
+          <div class="flex items-center gap-gutter-lg">
+            <a href="#programs" class="font-label text-label-lg text-light-primary whitespace-nowrap" data-design-text-token="label-lg">01 Flagship Breakthroughs</a>
+            <a href="#characterization" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap transition-colors duration-state-change" data-design-text-token="label-lg">02 Lab &amp; Pilot Suite</a>
+            <a href="#partners" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap transition-colors duration-state-change" data-design-text-token="label-lg">03 Co-Development</a>
+          </div>
+          <div class="hidden lg:flex items-center gap-gutter-sm">
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Pilot lines operational" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary"></span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">PILOT LINES ACTIVE · Q4 TRIAL SLOTS OPEN</span>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Alternating 2-Column Research Program Rows -->
+      <section id="programs" class="max-w-7xl mx-auto px-page-margin py-section-lg flex flex-col gap-section-lg">
+        <div class="max-w-2xl flex flex-col gap-gutter-md">
+          <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">FLAGSHIP BREAKTHROUGHS</span>
+          <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Engineered from microstructure to commercial coil.</h2>
+        </div>
+
+        <!-- Program Row 1 -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary" data-design-text-token="mono-sm">2025 R&amp;D 100 AWARD</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">API 5L X65 / X70</span>
+            </div>
+            <h3 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Hydrogen-Resistant Pipeline Steel</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">Designed for high-pressure gaseous hydrogen transport, this grade combines acicular and polygonal ferrite with niobium-rich nanoscale precipitates that trap diffusing hydrogen and suppress embrittlement.</p>
+
+            <div class="grid grid-cols-2 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NbC Nanotraps</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Controlled precipitation</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">Plant-Scale</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Hot-rolled to pipe form</span>
+              </div>
+            </div>
+
+            <div class="pt-gutter-sm">
+              <button type="button" onclick="openInquiryModal(&#39;Hydrogen-Resistant Pipeline Steel&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">Request Grade Qualification Data</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAxTEeNCh8EAUX339iaSGclvz1D0Qgi1aJ2SLunwaZbDWCxIv3ML_A7oeTE7boDfUuwWjEOTvLMJ-FgNdx8G_rvCxTh7TPfdHgK9MwR9BjijZ_kUia9R65t2teGGtTlXiXfHsYizn0mJ20pjH59ojuJBNzCrTWEcfSk5kAes2XNdZGQhxTZ_H7LCnN0x58I4pIOU0MNTmPjTUkH7MIDNM0pu5ZbzDr-4TBdRMPKA8DS6VIN7fqj8uyJoI2EYk" alt="Dual-phase and acicular ferrite steel microstructure imaged via polarized metallography" class="w-full h-96 object-cover" data-stitch-original-src="a48eaec65faf3fe0===../../images/microstructure_ebsd.jpg">
+            </div>
+          </div>
+        </div>
+
+        <!-- Program Row 2 (Reversed) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 lg:order-2 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-secondary" data-design-text-token="mono-sm">AUTOMOTIVE &amp; CIRCULARITY</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">UTS &gt; 900 MPa</span>
+            </div>
+            <h3 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Multiphase UHSS &amp; Scrap Metallurgy</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">Coupling Voronoi micromechanical homogenization with plane-strain bendability rigs to eliminate strain inhomogeneity in dual-phase and martensitic steels—while tolerating higher recycled scrap residuals.</p>
+
+            <div class="grid grid-cols-2 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">&gt; 85% Reduction</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cold-rolled equiaxed ferrite</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">30–100% Scrap</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">BOF &amp; EAF impurity models</span>
+              </div>
+            </div>
+
+            <div class="pt-gutter-sm">
+              <button type="button" onclick="openInquiryModal(&#39;Multiphase UHSS &amp; Scrap Metallurgy&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-secondary hover:text-light-tertiary transition-colors duration-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">Schedule Pilot Rolling Trial</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 lg:order-1">
+            <div class="rounded overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCvnjmMcn2o7-IsRHYziCgam5Zj3lSghcCw-QQLSex38eheZg3Zo_eK2v_Jfr1AuPi9Xb5jxRMJsJVxcNF3SjlGrrkjYr2Owl-nWTszpMAuwc7-Z9UxdRC6BUkv3btdEDZMWdd1QU8WR5S3kHvPrJqrLMYRYMtz-oQkTBAXLLfuuXO69Tfa4oOU_-gbUWXyDLaIBxgi7XWkrkW2KG0hYCItY9K3euKRnIMRjbvXul7ZdhXavuktBcfLXLdn" alt="Laboratory pilot hot-rolling mill processing heated steel strip" class="w-full h-96 object-cover" data-stitch-original-src="1b1d4f4240e38430===../../images/pilot_rolling_mill.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Instrumentation & Research Pillars Explorer -->
+      <section id="characterization" class="bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin py-section-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="max-w-2xl flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">INTEGRATED LAB INFRASTRUCTURE</span>
+              <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Four pillars under one roof.</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">Select a laboratory domain to inspect available analytical instruments, simulation tools, and pilot-scale facilities.</p>
+          </div>
+
+          <!-- COMPONENT: tabs-with-icon -->
+          <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="flex flex-col gap-gutter-xl">
+            <div role="tablist" aria-label="Laboratory domains" class="inline-flex flex-wrap items-center gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+              <button role="tab" id="tab-char" aria-selected="true" aria-controls="panel-char" tabindex="0" onclick="switchLabTab(&#39;char&#39;)" class="lab-tab inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-lg transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">biotech</span>
+                <span data-design-text-token="label-lg">Characterization</span>
+              </button>
+
+              <button role="tab" id="tab-comp" aria-selected="false" aria-controls="panel-comp" tabindex="-1" onclick="switchLabTab(&#39;comp&#39;)" class="lab-tab inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-transparent text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">deployed_code</span>
+                <span data-design-text-token="label-lg">Computational Metallurgy</span>
+              </button>
+
+              <button role="tab" id="tab-pilot" aria-selected="false" aria-controls="panel-pilot" tabindex="-1" onclick="switchLabTab(&#39;pilot&#39;)" class="lab-tab inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-transparent text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">precision_manufacturing</span>
+                <span data-design-text-token="label-lg">Pilot Scale-Up</span>
+              </button>
+
+              <button role="tab" id="tab-decarb" aria-selected="false" aria-controls="panel-decarb" tabindex="-1" onclick="switchLabTab(&#39;decarb&#39;)" class="lab-tab inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-transparent text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">recycling</span>
+                <span data-design-text-token="label-lg">Circular Decarbonization</span>
+              </button>
+            </div>
+
+            <!-- Panel 1: Characterization -->
+            <div role="tabpanel" id="panel-char" aria-labelledby="tab-char" tabindex="0" class="lab-panel grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">FE-SEM / EBSD / EDX</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Electron Microscopy Suite</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Crystallographic texture mapping, grain boundary misorientation, and elemental phase partitioning down to 10 nm.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">XRD / AES</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Surface &amp; Coating Analysis</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Auger electron spectroscopy and X-ray diffraction for tinplate FeSn₂ intermetallics, MagiZinc®, and oxide interfaces.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">DIC / PLANE-STRAIN</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Formability &amp; Fracture Rigs</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Full-scale plane-strain bendability testing with digital image correlation to detect punch separation in UHSS.</p>
+              </article>
+            </div>
+
+            <!-- Panel 2: Computational -->
+            <div role="tabpanel" id="panel-comp" aria-labelledby="tab-comp" tabindex="0" hidden class="lab-panel grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">VORONOI RVE</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Micromechanical Homogenization</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">2D and 3D representative volume elements predicting macroscopic yield surfaces from hard-and-soft phase morphology.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">HIGH-STRAIN FEM</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Tailored Work-Hardening Models</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Physically based strain-rate and temperature hardening descriptions extending low-strain lab data to stamping simulations.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">CALPHAD / TMCP</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Phase Transformation Kinetics</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Thermodynamic modeling of NbC precipitation, recrystallization kinetics, and continuous annealing line sensitivity.</p>
+              </article>
+            </div>
+
+            <!-- Panel 3: Pilot Scale-Up -->
+            <div role="tabpanel" id="panel-pilot" aria-labelledby="tab-pilot" tabindex="0" hidden class="lab-panel grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">VIM / VACUUM MELT</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Experimental Alloy Casting</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Controlled-atmosphere ingot casting for custom microalloyed chemistries and trace residual doping studies.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">600–700 °C COILING</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Pilot Hot &amp; Cold Rolling</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Multi-pass thermomechanical deformation and continuous annealing simulators replicating plant line schedules.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">COATING LINE</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Functional &amp; PV Substrates</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Pilot-line validation for thin-film photovoltaic steel substrates, electrolytic tinplate, and corrosion-barrier coatings.</p>
+              </article>
+            </div>
+
+            <!-- Panel 4: Decarbonization -->
+            <div role="tabpanel" id="panel-decarb" aria-labelledby="tab-decarb" tabindex="0" hidden class="lab-panel grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">&gt; 70% H₂ GAS</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Molten Slag Hydrogen Harvesting</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">10-tonne pilot demonstration capturing sensible heat from molten slag to generate hydrogen-rich process gas.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">Cu / Sn / Cr / Ni</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Recycled Scrap Residual Control</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Quantifying copper-rich cluster strengthening and oxidation kinetics at 1,180 °C for high-scrap EAF steelmaking.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">BENEFICIATION</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Raw Material Envelope</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">High-alumina iron ore slime beneficiation (&lt; 1.5% Al₂O₃) and low-coke submerged arc furnace ferro-alloy routes.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Jamshedpur Heritage & Three R&D Divisions -->
+      <section id="heritage" class="max-w-7xl mx-auto px-page-margin pt-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6">
+            <div class="rounded overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_QCeiBnbTAD5tF8pmvedsZDJxTzysnHZNIJm1zJWYwvNojd6urw5bS8W1ded42vMIqrkiusFLZGwSi8puTULNxwaFIR0xdD7IJvrpduF4bab-31A5_1GkD6bVFhrvYFPUG4dCp9BHYrSQ-5vJlGlv5KF72Nh2kwBxZd5YlB4lCbYWiqfdZ64OBEVfziQwinDb3U5ak4SD4wovtnYwGdTh4cAXOVR_5OahDbcGm1LTgivQtWe7jHhv7jHgsl4" alt="Tata Steel R&amp;D MaTRIx integrated metallurgy and scanning electron microscopy laboratory" class="w-full h-96 object-cover object-center" data-stitch-original-src="ae37ab0fbabb2c1e===../../images/hero_metallurgy_lab.jpg">
+              <div class="px-gutter-md py-gutter-sm bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">DR. J.J. IRANI CENTER FOR R&amp;D · JAMSHEDPUR</span>
+                <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">EST. 1937</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary" data-design-text-token="mono-sm">FOUNDED 1937</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-secondary" data-design-text-token="mono-sm">BIS LIMS LAB ID: 5182706</span>
+            </div>
+
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Three divisions advancing steel across India &amp; South East Asia.</h2>
+
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">Set up in 1937 at Jamshedpur as the Research and Control Laboratory—now anchored at the Dr. J.J. Irani Center for R&amp;D and adjacent Scientific Services (Burmamines)—MaTRIx LIMS coordinates sample chain of custody, ISO/IEC 17025 testing, and BIS-recognized certification.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">DIVISION 01</span>
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Research &amp; Development</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">MCJ, Corrosion Labs, Pilot Lines &amp; IP Cell</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">DIVISION 02</span>
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Scientific Services</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">RAC #1–#3, Metallography, Mechanical &amp; CRMT</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">DIVISION 03</span>
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Refractory Tech Group</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">High-temperature lining &amp; vessel life</span>
+              </div>
+            </div>
+
+            <div class="pt-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+              <a href="../lims-dashboard/LabDashboard.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Open MaTRIx LIMS Operations Portal</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">INTRANET · AD SSO RESTRICTED</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MaterialNEXT & Partner Co-Development Strip -->
+      <section id="partners" class="max-w-7xl mx-auto px-page-margin py-section-lg">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-xl md:p-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">OPEN INNOVATION &amp; OEM CO-DEVELOPMENT</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Co-develop grades or book accredited lab testing.</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">Through MaterialNEXT and our Tata Steel Advanced Materials Research Centres (TSAMRC), we partner with automotive OEMs, energy pipeline operators, and academic institutes from proof-of-concept to plant certification.</p>
+          </div>
+          <div class="lg:col-span-5 flex flex-wrap lg:justify-end gap-gutter-md">
+            <button type="button" onclick="openInquiryModal(&#39;Joint R&amp;D Co-Development&#39;)" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container px-gutter-lg py-gutter-md rounded transition-colors duration-state-change cursor-pointer">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Request Lab Testing</span>
+            </button>
+            <a href="#centres" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-outline hover:bg-light-surface-container-low px-gutter-lg py-gutter-md rounded transition-colors duration-state-change">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Locate Research Centres</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Global Research Centres Footer -->
+    <footer id="centres" class="bg-light-surface-container-lowest border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Tata Steel R&amp;D MaTRIx</span>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Integrated material research, characterization, and scale-up across India, the Netherlands, and the United Kingdom.</p>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">JAMSHEDPUR, INDIA</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Central R&amp;D Campus &amp; Pilot Lines</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">IJMUIDEN, NETHERLANDS</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">European Technology Centre</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">ROTHERHAM &amp; TEESSIDE, UK</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Advanced Steels &amp; Coating Labs</span>
+          </div>
+        </div>
+        <div class="pt-gutter-lg border-t border-light-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tata Steel Limited · Integrated R&amp;D MaTRIx</span>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">ISO/IEC 17025 ACCREDITED TESTING</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Lab Testing & Co-Development Inquiry Modal -->
+  <div id="inquiry-modal" hidden class="fixed inset-0 z-50 bg-dark-surface/70 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="inquiry-modal-title">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded max-w-lg w-full p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">LAB TESTING &amp; CO-DEVELOPMENT</span>
+          <h2 id="inquiry-modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Request MaTRIx Evaluation</h2>
+        </div>
+        <button type="button" onclick="closeInquiryModal()" aria-label="Close inquiry dialog" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-outline rounded cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form id="inquiry-form" onsubmit="submitInquiry(event)" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="inquiry-program" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Research Track / Facility</label>
+          <input id="inquiry-program" type="text" value="Joint R&amp;D Co-Development" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-gutter-md py-gutter-sm font-body text-body-md focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="inquiry-org" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Organization &amp; Contact Email</label>
+          <input id="inquiry-org" type="email" required placeholder="engineering@partner-oem.com" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-gutter-md py-gutter-sm font-body text-body-md focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="inquiry-scope" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Target Alloy Grade or Test Standard</label>
+          <textarea id="inquiry-scope" rows="3" placeholder="e.g., EBSD grain size analysis, API 5L X70 hydrogen permeation, or pilot annealing trial" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface px-gutter-md py-gutter-sm font-body text-body-md focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"></textarea>
+        </div>
+        <div class="flex items-center justify-end gap-gutter-md pt-gutter-sm">
+          <button type="button" onclick="closeInquiryModal()" class="px-gutter-md py-gutter-sm rounded border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low cursor-pointer">
+            <span data-design-text-token="label-lg">Cancel</span>
+          </button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container cursor-pointer">
+            <span data-design-text-token="label-lg">Send Testing Brief</span>
+          </button>
+        </div>
+      </form>
+
+      <div id="inquiry-success" hidden class="flex flex-col gap-gutter-md py-gutter-md">
+        <div class="flex items-center gap-gutter-sm text-light-secondary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Testing Brief Logged</span>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Your specification request has been routed to the MaTRIx characterization and pilot-line coordination desk.</p>
+        <div class="flex justify-end">
+          <button type="button" onclick="closeInquiryModal()" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Done</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function switchLabTab(tabKey) {
+      var keys = ['char', 'comp', 'pilot', 'decarb'];
+      keys.forEach(function (k) {
+        var tab = document.getElementById('tab-' + k);
+        var panel = document.getElementById('panel-' + k);
+        if (!tab || !panel) return;
+        var active = k === tabKey;
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        tab.setAttribute('tabindex', active ? '0' : '-1');
+        if (active) {
+          tab.classList.add('bg-light-secondary', 'text-light-on-secondary');
+          tab.classList.remove('bg-transparent', 'text-light-on-surface-variant');
+          panel.removeAttribute('hidden');
+        } else {
+          tab.classList.remove('bg-light-secondary', 'text-light-on-secondary');
+          tab.classList.add('bg-transparent', 'text-light-on-surface-variant');
+          panel.setAttribute('hidden', '');
+        }
+      });
+    }
+
+    function openInquiryModal(trackName) {
+      var modal = document.getElementById('inquiry-modal');
+      var form = document.getElementById('inquiry-form');
+      var success = document.getElementById('inquiry-success');
+      var input = document.getElementById('inquiry-program');
+      if (trackName && input) {
+        input.value = trackName;
+      }
+      if (form && success) {
+        form.removeAttribute('hidden');
+        success.setAttribute('hidden', '');
+      }
+      if (modal) {
+        modal.removeAttribute('hidden');
+      }
+    }
+
+    function closeInquiryModal() {
+      var modal = document.getElementById('inquiry-modal');
+      if (modal) {
+        modal.setAttribute('hidden', '');
+      }
+    }
+
+    function submitInquiry(event) {
+      event.preventDefault();
+      var form = document.getElementById('inquiry-form');
+      var success = document.getElementById('inquiry-success');
+      if (form && success) {
+        form.setAttribute('hidden', '');
+        success.removeAttribute('hidden');
+      }
+    }
+  </script>
+
+
+
+</body></html>
